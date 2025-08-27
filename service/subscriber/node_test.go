@@ -1,0 +1,19 @@
+package subscriber
+
+import (
+	"testing"
+
+	. "github.com/smartystreets/goconvey/convey"
+)
+
+func TestParseNodeFromURL(t *testing.T) {
+	Convey("ParseNodeFromURL", t, func() {
+		Convey("vmess", func() {
+			url := "vmess://eyJ2IjoiMiIsInBzIjoiQzAxIHwgXHU3ZjhlXHU1NmZkIHwgMTAwME1cdTVlMjZcdTViYmQgfCBDTjIgR0lBIFx1NGUwOVx1N2Y1MVx1NzZmNFx1OGZkZVx1N2ViZlx1OGRlZiIsImFkZCI6ImNnMWMwMS53YWltYW9nb2dvZ28uY2MiLCJwb3J0IjoiNDQzIiwiaWQiOiJiNDRmYzJkYi0wYTJiLTQ3ODgtYjJjMS1iZDE4ZjdlYzhjNjgiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJjZzFjMDEud2FpbWFvZ29nb2dvLmNjIiwicGF0aCI6IlwvYXBpXC92MVwvZ3JhcGhxbCIsInNuaSI6ImNnMWMwMS53YWltYW9nb2dvZ28uY2MiLCJ0bHMiOiJ0bHMiLCJmcCI6ImNocm9tZSJ9"
+
+			_, err := ParseNodeFromURL(url)
+			So(err, ShouldBeNil)
+			// So(go,ShouldBeN)
+		})
+	})
+}

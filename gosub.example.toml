@@ -1,0 +1,8 @@
+LogLevel = "debug"
+Host = "0.0.0.0"
+Port = 8899
+
+[[Subscribers]]
+Name = "Test"
+URL = "https://"
+UserAgent = "v2ray"
